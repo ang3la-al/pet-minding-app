@@ -1,0 +1,57 @@
+.chat-input-container {
+    display: flex;
+    align-items: center;
+    width: 100%;
+    border: 1px solid #ccc;
+    border-radius: 20px;
+    padding: 5px;
+  }
+  
+  .chat-input {
+    flex: 1; /* Takes up remaining space */
+    padding: 10px;
+    border: none;
+    outline: none;
+    font-size: 14px;
+  }
+  
+  .send-button {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: none;
+    border: none;
+    cursor: pointer;
+    padding: 5px;
+    margin-left: 10px;
+    width: 36px;
+    height: 36px;
+    border-radius: 50%;
+    /* transition: transform 0.3s ease, box-shadow 0.3s ease-in-out; */
+  }
+  
+  .send-icon {
+    width: 24px;
+    height: 24px;
+    object-fit: contain;
+  }
+  
+  .send-button {
+    margin-right: 1rem;
+  }
+
+  .send-button:hover {
+    transform: scale(1.1); /* Slightly enlarge the icon on hover */
+    box-shadow: 0 0 8px rgba(255, 140, 0, 0.7); /* Shine effect */
+  }
+  
+  .send-button:active {
+    transform: scale(0.9); /* Slight shrink on click */
+    box-shadow: 0 0 10px rgba(255, 140, 0, 0.9); /* More shine effect on click */
+  }
+  
+  .send-icon {
+    width: 20px;
+    height: 20px;
+    object-fit: contain;
+  }
